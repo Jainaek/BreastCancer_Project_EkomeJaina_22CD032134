@@ -1,0 +1,6 @@
+Name: Ekome Jaina
+Matric Number: 22CD032134
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Pickle
+Live URL: https://breastcancer-project-ekomejaina.onrender.com/>
+GitHub Repository: https:https://github.com/Jainaek/BreastCancer_Project_EkomeJaina_22CD032134
